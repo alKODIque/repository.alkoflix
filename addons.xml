@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.alkoflix" version="2.4.4" name="alkoFlix" provider-name="Les alKODIques">
+<addon id="plugin.video.alkoflix" version="2.4.5" name="alkoFlix" provider-name="Les alKODIques">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" version="2.31.0" />
@@ -29,8 +29,8 @@
             <fanart>fanart.jpg</fanart>
             <clearlogo>clearlogo.png</clearlogo>
         </assets>
-        <news lang="en">New Personalize Images action at the bottom of alkoFlix Options: choose posters, fanart, logos and landscapes for movies, shows, seasons and collections. Choices are portable via backup and require no extra network calls while browsing.</news>
-        <news lang="fr">Personnaliser les images dans Options (alkoFlix) : affiches, fanarts, clearlogos et landscapes, pour films, séries, saisons et sagas. Sélections sauvegardées/restaurées avec le profil ; aucun appel réseau supplémentaire pour les menus ou widgets.</news>
+        <news lang="en">Hide and restore abandoned movie collections in Your Next Movie, with automatic revival after a new watch and portable backup support. Playback progress and watched history remain unchanged.</news>
+        <news lang="fr">Abandonner ou réactiver une saga dans Votre prochain film, avec réactivation automatique après un nouveau visionnement et prise en charge des sauvegardes. Les suivis et statuts Vu restent intacts.</news>
     </extension>
 </addon>
 <addon id="repository.alkoflix" name="Dépôt alkoFlix" version="1.0.1" provider-name="Les alKODIques">
