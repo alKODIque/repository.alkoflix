@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.alkoflix" version="2.5.0" name="alkoFlix" provider-name="Les alKODIques">
+<addon id="plugin.video.alkoflix" version="2.5.1" name="alkoFlix" provider-name="Les alKODIques">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" version="2.31.0" />
@@ -28,8 +28,8 @@
             <fanart>fanart.jpg</fanart>
             <clearlogo>clearlogo.png</clearlogo>
         </assets>
-        <news lang="en">New icon packs, saga tracking synchronization and improved presets.</news>
-        <news lang="fr">Ajout de packs d’icônes, synchronisation du suivi des sagas et amélioration des préréglages.</news>
+        <news lang="en">Fix tracking provider selection in Presets.</news>
+        <news lang="fr">Correction de la sélection du fournisseur de suivi dans les préréglages.</news>
     </extension>
 </addon>
 <addon id="repository.alkoflix" name="Dépôt alkoFlix" version="1.0.1" provider-name="Les alKODIques">
