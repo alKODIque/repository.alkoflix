@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="resource.images.alkodicons.alkoflix" name="Icônes alkoFlix - alkoFlix" version="1.0.0" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">alkoFlix Signature Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - alkoFlix</summary>
+        <description lang="en">Optional icon pack using the official alkoFlix turquoise-to-blue gradient on a Coal background.</description>
+        <description lang="fr">Pack d’icônes facultatif : dégradé turquoise et bleu du logo officiel alkoFlix sur fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
