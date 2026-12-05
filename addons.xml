@@ -72,7 +72,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.blue-green" name="Icônes alkoFlix - Blue-Green" version="1.0.0" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.blue-green" name="Icônes alkoFlix - Blue-Green" version="1.0.1" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -89,7 +89,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.classic" name="Icônes alkoFlix - Classic" version="1.0.1" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.classic" name="Icônes alkoFlix - Classic" version="1.0.2" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -123,7 +123,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.orange" name="Icônes alkoFlix - Orange" version="1.0.1" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.orange" name="Icônes alkoFlix - Orange" version="1.0.2" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -140,7 +140,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.pink" name="Icônes alkoFlix - Pink" version="1.0.1" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.pink" name="Icônes alkoFlix - Pink" version="1.0.2" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -157,7 +157,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.purple" name="Icônes alkoFlix - Purple" version="1.0.1" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.purple" name="Icônes alkoFlix - Purple" version="1.0.2" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
