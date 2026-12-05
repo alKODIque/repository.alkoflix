@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.alkoflix" version="2.4.5" name="alkoFlix" provider-name="Les alKODIques">
+<addon id="plugin.video.alkoflix" version="2.5.0" name="alkoFlix" provider-name="Les alKODIques">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" version="2.31.0" />
@@ -11,7 +11,6 @@
         <import addon="script.module.urllib3" version="1.26.16+matrix.1" />
         <import addon="script.module.beautifulsoup4" />
         <import addon="script.module.addon.signals" />
-        <import addon="resource.images.alkodicons.coal" version="1.0.0" optional="true" />
     </requires>
     <extension point="xbmc.python.pluginsource" library="resources/lib/router.py">
         <provides>video</provides>
@@ -29,8 +28,8 @@
             <fanart>fanart.jpg</fanart>
             <clearlogo>clearlogo.png</clearlogo>
         </assets>
-        <news lang="en">Hide and restore abandoned movie collections in Your Next Movie, with automatic revival after a new watch and portable backup support. Playback progress and watched history remain unchanged.</news>
-        <news lang="fr">Abandonner ou réactiver une saga dans Votre prochain film, avec réactivation automatique après un nouveau visionnement et prise en charge des sauvegardes. Les suivis et statuts Vu restent intacts.</news>
+        <news lang="en">New icon packs, saga tracking synchronization and improved presets.</news>
+        <news lang="fr">Ajout de packs d’icônes, synchronisation du suivi des sagas et amélioration des préréglages.</news>
     </extension>
 </addon>
 <addon id="repository.alkoflix" name="Dépôt alkoFlix" version="1.0.1" provider-name="Les alKODIques">
@@ -56,7 +55,58 @@
         <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.coal" name="Icônes alkoFlix - Coal" version="1.0.3" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.alkoflix" name="Icônes alkoFlix - alkoFlix" version="1.0.0" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">alkoFlix Signature Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - alkoFlix</summary>
+        <description lang="en">Optional icon pack using the official alkoFlix turquoise-to-blue gradient on a Coal background.</description>
+        <description lang="fr">Pack d’icônes facultatif : dégradé turquoise et bleu du logo officiel alkoFlix sur fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.blue-green" name="Icônes alkoFlix - Blue-Green" version="1.0.0" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Blue-Green alkoFlix Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - Blue-Green</summary>
+        <description lang="en">Optional alkoFlix Blue-Green icon pack with a Coal background.</description>
+        <description lang="fr">Pack d’icônes Blue-Green facultatif pour alkoFlix avec fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.classic" name="Icônes alkoFlix - Classic" version="1.0.1" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Classic alkoFlix Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - Classic</summary>
+        <description lang="en">Optional alkoFlix Classic icon pack with a Coal background.</description>
+        <description lang="fr">Pack d’icônes Classic facultatif pour alkoFlix avec fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.coal" name="Icônes alkoFlix - Coal" version="1.0.4" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -64,8 +114,76 @@
     <extension point="xbmc.addon.metadata">
         <summary lang="en">Coal alkoFlix Icons</summary>
         <summary lang="fr">Icônes alkoFlix - Coal</summary>
-        <description lang="en">Optional alkoFlix icon pack with a Coal background.</description>
-        <description lang="fr">Pack d’icônes facultatif pour alkoFlix avec fond Coal.</description>
+        <description lang="en">Optional alkoFlix Coal icon pack with a Coal background.</description>
+        <description lang="fr">Pack d’icônes Coal facultatif pour alkoFlix avec fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.orange" name="Icônes alkoFlix - Orange" version="1.0.1" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Orange alkoFlix Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - Orange</summary>
+        <description lang="en">Optional alkoFlix Orange icon pack with a Coal background.</description>
+        <description lang="fr">Pack d’icônes Orange facultatif pour alkoFlix avec fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.pink" name="Icônes alkoFlix - Pink" version="1.0.1" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Pink alkoFlix Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - Pink</summary>
+        <description lang="en">Optional alkoFlix Pink icon pack with a Coal background.</description>
+        <description lang="fr">Pack d’icônes Pink facultatif pour alkoFlix avec fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.purple" name="Icônes alkoFlix - Purple" version="1.0.1" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Purple alkoFlix Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - Purple</summary>
+        <description lang="en">Optional alkoFlix Purple icon pack with a Coal background.</description>
+        <description lang="fr">Pack d’icônes Purple facultatif pour alkoFlix avec fond Coal.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.images.alkodicons.red" name="Icônes alkoFlix - Red" version="1.0.0" provider-name="Les alKODIques">
+    <extension point="kodi.resource.images" compile="false" type="icons" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Red alkoFlix Icons</summary>
+        <summary lang="fr">Icônes alkoFlix - Red</summary>
+        <description lang="en">Optional alkoFlix icon pack with solid Netflix red symbols on a Coal background.</description>
+        <description lang="fr">Pack d’icônes alkoFlix rouge Netflix uni sur fond Coal.</description>
         <platform>all</platform>
         <assets>
             <icon>icon.png</icon>
