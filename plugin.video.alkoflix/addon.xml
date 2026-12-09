@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<addon id="plugin.video.alkoflix" version="2.5.2" name="alkoFlix" provider-name="Les alKODIques">
+<addon id="plugin.video.alkoflix" version="2.5.4" name="alkoFlix" provider-name="Les alKODIques">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" version="2.31.0" />
@@ -27,7 +27,7 @@
             <fanart>fanart.jpg</fanart>
             <clearlogo>clearlogo.png</clearlogo>
         </assets>
-        <news lang="en">Fix contextual filters for followed and abandoned sagas.</news>
-        <news lang="fr">Correction des filtres contextuels des sagas suivies et abandonnées.</news>
+        <news lang="en">Added the alkoPaste calendar, which you can customize to show the content you want.</news>
+        <news lang="fr">Ajout du calendrier alkoPaste, personnalisable selon les contenus que vous souhaitez voir.</news>
     </extension>
 </addon>
