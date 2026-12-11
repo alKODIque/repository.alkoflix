@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="resource.images.alkodicons.purple" name="Icônes alkoFlix - Purple" version="1.0.2" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.purple" name="Icônes alkoFlix - Purple" version="1.0.3" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -9,6 +9,8 @@
         <summary lang="fr">Icônes alkoFlix - Purple</summary>
         <description lang="en">Optional alkoFlix Purple icon pack with a Coal background.</description>
         <description lang="fr">Pack d’icônes Purple facultatif pour alkoFlix avec fond Coal.</description>
+        <news lang="en">New blue-to-purple gradient for the Purple icon pack.</news>
+        <news lang="fr">Nouveau dégradé bleu et violet pour le pack Purple.</news>
         <platform>all</platform>
         <assets>
             <icon>icon.png</icon>
