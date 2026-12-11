@@ -72,7 +72,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="resource.images.alkodicons.blue-green" name="Icônes alkoFlix - Blue-Green" version="1.0.2" provider-name="Les alKODIques">
+<addon id="resource.images.alkodicons.blue-green" name="Icônes alkoFlix - Blue-Green" version="1.0.3" provider-name="Les alKODIques">
     <extension point="kodi.resource.images" compile="false" type="icons" />
     <requires>
         <import addon="kodi.resource" version="1.0.0"/>
@@ -82,6 +82,8 @@
         <summary lang="fr">Icônes alkoFlix - Blue-Green</summary>
         <description lang="en">Optional alkoFlix Blue-Green icon pack with a Coal background.</description>
         <description lang="fr">Pack d’icônes Blue-Green facultatif pour alkoFlix avec fond Coal.</description>
+        <news lang="en">Consistent blue-to-green gradient across menu and media icons.</news>
+        <news lang="fr">Dégradé bleu et vert harmonisé sur toutes les icônes thématiques.</news>
         <platform>all</platform>
         <assets>
             <icon>icon.png</icon>
