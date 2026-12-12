@@ -195,4 +195,20 @@
         </assets>
     </extension>
 </addon>
+<addon id="service.af3.surveillance" name="AF3 Surveillance" version="1.0.2" provider-name="Les alKODIques">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="fr_FR">Retour automatique à l'accueil après une mise à jour d'Arctic Fuse 3.</summary>
+        <summary lang="en_GB">Return to Home after an Arctic Fuse 3 update.</summary>
+        <description lang="fr_FR">Détecte le remplacement d'Arctic Fuse 3, même à version identique, et revient à l'accueil dès la fin de son rechargement, si le skin est actif et qu'aucune lecture n'est en cours. Aucun contrôle HTTP nécessaire.</description>
+        <description lang="en_GB">Detects Arctic Fuse 3 replacement, including same-version reinstalls, and returns to Home as soon as the skin finishes reloading, when the skin is active and playback is idle. No HTTP control required.</description>
+        <platform>all</platform>
+        <license>MIT</license>
+        <assets><icon>icon.png</icon></assets>
+        <news>1.0.2 : Retour à l'accueil dès la fin du rechargement d'Arctic Fuse 3, sans attente fixe de 30 secondes.</news>
+    </extension>
+</addon>
 </addons>
