@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.alkoflix" version="2.5.10" name="alkoFlix" provider-name="Les alKODIques">
+<addon id="plugin.video.alkoflix" version="2.5.12" name="alkoFlix" provider-name="Les alKODIques">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" version="2.31.0" />
@@ -28,8 +28,8 @@
             <fanart>fanart.jpg</fanart>
             <clearlogo>clearlogo.png</clearlogo>
         </assets>
-        <news lang="en">Easier AllDebrid sign-in and improved MDbList tracking under the alkoFlix name (MDbList reconnection required).</news>
-        <news lang="fr">Connexion AllDebrid simplifiée et suivi MDbList amélioré au nom d’alkoFlix (reconnexion MDbList requise).</news>
+        <news lang="en">Automatic and manual refresh of icon packs.</news>
+        <news lang="fr">Actualisation automatique et manuelle des packs d’icônes.</news>
     </extension>
 </addon>
 <addon id="repository.alkoflix" name="Dépôt alkoFlix" version="1.0.1" provider-name="Les alKODIques">

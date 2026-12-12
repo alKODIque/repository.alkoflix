@@ -1,3 +1,225 @@
+2.5.12 (11-12-2026)
+- Correction du bouton d’actualisation des icônes : déclenchement de la purge ciblée et notifications de demande et de résultat.
+
+2.5.11 (11-12-2026)
+- Actualisation automatique du cache du pack d’icônes sélectionné après une mise à jour. Bouton d’actualisation manuelle dans les Préréglages, sans effacer les autres images Kodi.
+
+2.5.10 (09-12-2026)
+- MDbList : connexion par code au nom d’alkoFlix. Pour associer une installation déjà connectée, choisir MDbList dans Préréglages → Fournisseur de suivi.
+
+2.5.9 (09-12-2026)
+- Suivi MDbList : nouvel essai en cas de coupure réseau à l’arrêt de la lecture. Le journal indique si MDbList a confirmé la fermeture de Now Playing.
+
+2.5.8 (09-12-2026)
+- Connexion et reconnexion AllDebrid en tête des Préréglages. Les notifications de lecture précisent les problèmes de connexion, de Premium et les restrictions signalées par AllDebrid.
+
+2.5.7 (09-12-2026)
+- Avec le suivi MDbList, Now Playing affiche le film ou l’épisode en cours et suit les pauses et les reprises dans Kodi.
+
+2.5.6 (09-12-2026)
+- Favoris TMDb : retrait prioritaire avant la lecture des listes et les ajouts d’autres titres en attente. Prise en charge des confirmations TMDb sans champ « success ».
+
+2.5.5 (09-12-2026)
+- Favoris : synchronisation automatique des films et séries dans les deux sens avec TMDb et/ou Trakt. Les favoris existants sont fusionnés au premier passage.
+
+2.5.4 (08-12-2026)
+- Deux options dans Préréglages > Catalogue alkoPaste permettent de choisir les contenus du calendrier global et de regrouper les diffusions des sept jours en une seule liste d’épisodes. Par défaut, toutes les sections sont cochées et les jours ont chacun leur dossier.
+- Les widgets du calendrier global reprennent les choix actuels, y compris les raccourcis créés en 2.5.3. Les widgets associés à un jour précis conservent ce jour.
+
+2.5.3 (08-12-2026)
+- Ajout de « Calendrier alkoPaste » à la racine du catalogue, juste avant « Vos suivis de lecture ». Il réunit par jour les diffusions de toutes les sections de séries, y compris celles que vous ne suivez pas.
+
+2.5.2 (05-12-2026)
+- Vos Sagas et Sagas abandonnées : respect des filtres des suivis TMDb et alkoPaste avant la pagination, y compris à l’ouverture des sagas. Le suivi global et sa synchronisation restent inchangés.
+
+2.5.1 (05-12-2026)
+- Correction du bouton de sélection du fournisseur de suivi dans les préréglages : ouverture du sélecteur Trakt, MDbList ou alkoFlix.
+
+2.5.0 (05-12-2026)
+- Nouveaux packs d’icônes facultatifs : alkoFlix, Blue-Green, Classic, Orange, Pink, Purple et Red ; pack Coal mis à jour. Sélection dans Préréglages, icônes générées et menus personnalisés adaptés.
+- Préréglages : fréquence de mise à jour automatique du catalogue alkoPaste et de la base de liens, au choix 24 h (par défaut) ou 12 h.
+- Réglages : onglet Synchro sous Préréglages ; rappel de fin d’abonnement AllDebrid et choix global du fournisseur de suivi avec connexion proposée si nécessaire. Icône des sagas abandonnées identique à celle des séries abandonnées.
+- Suivi des sagas indépendant du fournisseur Local, Trakt ou MDbList. Dossiers Vos Sagas et Sagas abandonnées ; suivi, abandon et réactivation via le menu contextuel.
+- Synchronisation multi-appareils alkoPastes selon les réglages des favoris, avec miroir privé distinct et fusion par date de modification. Historique, progression et favoris inchangés.
+
+2.4.8 (05-12-2026)
+- Ajout du pack d’icônes alkoFlix : dégradé turquoise à bleu du logo officiel sur fond Coal. Autres packs et préférences inchangés.
+
+2.4.7 (05-12-2026)
+- Packs d’icônes : retrait de Blue, Green renommé Blue-Green sans retouche, ajout de Red en rouge Netflix uni sur fond Coal.
+- Compatibilité des anciens chemins et des préférences Blue/Green ; choix par défaut et autres packs inchangés.
+
+2.4.6 (05-12-2026)
+- Choix du pack d’icônes dans les Préréglages : Par défaut, Coal, Blue, Classic, Green, Orange, Pink et Purple. Installation facultative à la demande, repli sur les icônes originales.
+- Les menus personnalisés et les illustrations poster/landscape générées suivent le pack actif. Les images personnelles restent intactes. Le choix est conservé lors de l’application des préréglages 1080p/4K.
+
+2.4.5 (03-12-2026)
+- Votre prochain film : abandon et réactivation des sagas, sans modifier les suivis de lecture. Préférences sauvegardées et restaurées ; filtre local appliqué avant les catégories et la pagination.
+
+2.4.4 (02-12-2026)
+- Index de classification partagé entre les catégories de Votre prochain film.
+
+2.4.3 (02-12-2026)
+- Votre prochain film : index technique des appartenances aux sagas et cache de progression invalidé par toute modification de l’historique.
+
+2.4.2 (02-12-2026)
+- Retrait définitif de TR4KER : source, secours, clé API et anciens réglages exclus des sauvegardes et restaurations.
+
+2.4.1 (02-12-2026)
+- Ajout de « Votre prochain film » dans les suivis de lecture Films : progression des sagas selon les dates de sortie et l’historique du fournisseur actif.
+
+2.4.0 (22-11-2026)
+- Correctif v2.4.0 : changement manuel d’image depuis un widget sans ReloadSkin ni rafraîchissement des vignettes ; actualisation immédiate réservée aux menus internes alkoFlix.
+- Dossiers personnels : nouvelle option « Parcourir mon appareil… » dans le choix d’icône, pour sélectionner un PNG, JPG, WebP ou GIF depuis Kodi (disque, USB, partage réseau).
+- L’image choisie est copiée dans les données permanentes de navigator.db et matérialisée dans le profil Kodi. Elle ne dépend plus du chemin d’origine et reste protégée lors du vidage des caches.
+- Sauvegarde/restauration : navigator.db transporte aussi les données binaires des images personnelles ; elles se recréent automatiquement sur les autres appareils, sans téléchargement ni requête supplémentaire dans les widgets.
+- Les icônes natives, le pack Coal, le renommage et les dossiers imbriqués conservent leur fonctionnement. Taille maximale de 4 Mo par image, 32 Mo d’images intégrées au total pour préserver les sauvegardes.
+
+2.3.100 (22-11-2026)
+- Choix manuel d’images : la galerie TMDb propose toutes les langues, quelle que soit la préférence globale configurée (le tri garde les images FR/EN plus faciles à trouver).
+- L’URL choisie manuellement reste strictement prioritaire sur les règles de langue/fournisseur lors de l’affichage, sans filtre ou remplacement ultérieur.
+- Clearlogo personnalisé d’une saison : applique aussi tvshow.clearlogo, propriété utilisée en priorité par certains skins.
+- Après le choix : actualisation du conteneur ou rechargement du skin seulement pour les widgets, afin de voir la nouvelle image sans attendre un redémarrage.
+- Les fanarts principaux, paysages et fanarts supplémentaires sont toujours indépendants ; base customart.db persistante, protégée des vidages de caches, sauvegardée/restaurée.
+
+2.3.99 (22-11-2026)
+- Images personnalisées : « Fanart principal (arrière-plan) » et « Landscape (vignette) » restent strictement indépendants, avec leurs URL et choix propres.
+- Un fanart personnalisé remplace uniquement la toile de fond principale (fanart/tvshow.fanart) : les fanarts supplémentaires (fanart1…10 / tvshow.fanart1…10) et leur rotation AF3 restent inchangés.
+- Correction d’une priorité d’affichage : dans les listes complètes de films et séries, le fond personnalisé est appliqué après les images issues de la galerie automatique, y compris pour les widgets.
+- Aucun appel réseau ni nouvelle base de données : conservation des choix dans customart.db, inchangée et toujours protégée des vidages de cache et incluse dans les sauvegardes.
+
+2.3.98 (22-11-2026)
+- Nouvelle entrée « Personnaliser les images… » tout en bas d’Options (alkoFlix) dans le menu contextuel des films, séries, saisons et sagas.
+- Choix individuel d’une affiche, d’un fanart de fond, d’un clearlogo ou d’un landscape via galerie TMDb/Fanart.tv ou URL d’image. Remise à zéro par type d’image ou pour tout le média.
+- Base de données personnelle customart.db : les images sélectionnées sont conservées à travers les vidages de cache, les réglages de langue et les changements de fournisseur. Les saisons sont distinguées par numéro ; aucune fuite vers les autres saisons.
+- Maintenance : commande séparée « Supprimer toutes les images personnalisées » avec confirmation. Les nettoyages manuels, automatiques et les vidages généraux de cache ne modifient jamais ces sélections ; elles restent incluses dans les sauvegardes. Le nettoyeur de miniatures Kodi ignore les textures correspondant aux images personnalisées encore sélectionnées.
+- Intégration aux sauvegardes/restaurations portables et maîtres alkoFlix, avec validation SQLite. Compatibilité avec les anciennes sauvegardes préservée.
+- Performance : consultation en mémoire des sélections locales ; aucun nouvel appel réseau à l’ouverture des menus, widgets, fiches ou listes. Les galeries sont chargées uniquement lors d’une modification volontaire.
+
+2.3.97 (22-11-2026)
+- Fanart.tv prioritaire : les images sont choisies dans la langue demandée, puis en anglais ; une image en langue étrangère ne passe plus devant une version FR/EN, même si elle a plus de votes.
+- Sans image FR/EN chez Fanart.tv, alkoFlix revient à la sélection TMDb habituelle pour les affiches et paysages, y compris ceux des saisons ; la priorité aux images propres à chaque saison est conservée.
+- Les fanarts d'arrière-plan neutres (sans texte), les titres, les clearlogos et les menus hors de cette option ne changent pas.
+- Resélection ciblée et automatique des visuels Fanart.tv mis en cache avec l'ancienne logique, sans vider les caches Kodi ni recharger les fiches TMDb.
+
+2.3.96 (22-11-2026)
+- Ajout d'une option « Choisir les images indépendamment de la langue » dans Images > Fanart.tv, disponible lorsque Fanart.tv est le fournisseur principal, désactivée par défaut.
+- Lorsque cette option est activée, Fanart.tv passe avant TMDb pour les affiches et landscapes, même lorsque sa langue ne correspond pas au réglage. Les paysages propres aux saisons prennent le pas sur ceux de la série ; TMDb reste un secours.
+- La sélection Fanart.tv peut désormais choisir une image dans toute langue (images les plus appréciées) ; les fanarts de fond continuent à favoriser les images neutres sans texte.
+- Actualisation ciblée des illustrations Fanart.tv déjà en cache lors du changement d'option, sans recharger les fiches TMDb. Comportement historique préservé quand l'option est désactivée ; clearlogos et titres non modifiés.
+
+2.3.95 (22-11-2026)
+- Landscapes du Contenu Québec : priorité fr-CA > fr > fr-FR > en-US/en > sans langue, indépendamment des notes de popularité TMDb, pour les films, séries et saisons.
+- TMDb et Fanart.tv : sélection cohérente des miniatures horizontales avec texte français ; les visuels neutres restent réservés aux fonds selon leur logique propre.
+- Sagas : la sélection des landscapes de collection utilise également la priorité française Québec sans modifier la sélection du fanart neutre.
+- Menus, widgets, favoris, recommandations, épisodes et fiches d'informations qui consomment les métadonnées : sélection commune cohérente.
+- Cache : resélection progressive des seules fiches Québec construites avec une ancienne version des Landscapes ; aucune purge du cache des images Kodi. Pas de requête ajoutée au moment d'afficher les landscapes déjà présents.
+- Hors Québec : aucune modification des préférences de langue des images.
+
+2.3.94 (22-11-2026)
+- Clearlogos du Contenu Québec : corrige le cas où un logo TMDb français étiqueté fr-FR pouvait être classé après un logo anglais. Nouvelle priorité des clearlogos QC : fr-CA, français sans pays, fr-FR, anglais, puis sans langue. Les affiches gardent leur propre ordre.
+- Titres du Contenu Québec : lorsqu'une traduction fr-CA reprend par erreur le titre anglais d'une œuvre originale québécoise francophone, l'original français déjà connu prend le relais (ex. Ailleurs la nuit). Les véritables traductions québécoises et les œuvres originales anglophones ne sont pas modifiées.
+- Raccourcis et favoris Québec : transmet correctement le contexte QC, y compris pour les favoris historiques, recommandations, calendriers et widgets. Les menus mixtes et hors Québec restent indépendants.
+- Cache : actualise progressivement les anciennes fiches QC pour les titres et clearlogos sans vidage du cache Kodi. Pas d'appel API pour le choix des images dans les menus ou fenêtres ; pas de modification des fanarts et paysages Landscape.
+- Priorité du fournisseur des clearlogos préservée : TMDb d'abord, Fanart.tv en secours.
+
+2.3.93 (22-11-2026)
+- Contenu Québec : harmonise les clearlogos avec les priorités régionales des affiches (fr-CA, français sans pays, anglais, fr-FR, sans langue), sans modifier les préférences hors Québec.
+- TMDb conserve la priorité absolue sur Fanart.tv pour les clearlogos du même média. Les choix sont appliqués à l'acquisition TMDb/Fanart.tv et à l'affichage dans les menus, widgets et fenêtres.
+- Cache : invalide uniquement les anciennes fiches de films et séries du parcours Québec pour recalculer les clearlogos ; les métadonnées hors Québec, fanarts et Landscape restent inchangés. Pas d'appel API supplémentaire à l'ouverture des fenêtres de lecture.
+
+2.3.92 (22-11-2026)
+- Recherches rapides films/séries (uniquement réglages EN/EN) : réutilise d'abord l'affiche de la fiche en cache, déjà sélectionnée selon la langue des images et le fournisseur. En l'absence de fiche en cache, conserve l'affiche de recherche sans appel réseau additionnel.
+- Saisons et épisodes : la galerie d'affiches de saison déjà incluse dans la réponse TMDb est sélectionnée suivant la langue d'image et le fournisseur pour tous les contenus, et non plus seulement Québec. Les calendriers, les listes d'épisodes, les favoris et les widgets partagent cette sélection.
+- Cache des épisodes/saisons : la clé tient désormais compte des langues des textes et des images, de la résolution d'affiche, de la version du sélecteur d'images et du contexte Québec. La prochaine consultation reconstruit les anciennes entrées automatiquement, sans vidage global du cache.
+- Aucun nouvel appel TMDb/Fanart.tv pour le sélecteur de liens, Up Next ou les résultats de recherche rapides ; les imagettes d'épisodes, les Landscape et les fonds neutres sont préservés.
+
+2.3.91 (22-11-2026)
+- Sagas : conserve deux visuels distincts à partir des images TMDb déjà chargées : Landscape avec titre si disponible, fanart de fond sans langue.
+- Correction dans les résultats de sagas, favoris normaux et personnalisés et fiches Infos & Extras.
+- Recherches rapides films/séries : rétablit la vignette Landscape de la recherche ou du cache, sans réintroduire d'image non vérifiée dans le fanart de fond.
+- Aucun appel API supplémentaire. Affiches, épisodes, saisons, Up Next et fenêtre du sélecteur de liens préservés.
+
+2.3.90 (22-11-2026)
+- Up Next des sagas : restaure un arrière-plan neutre pour le prochain film lorsque ses métadonnées sont déjà en cache local.
+- Si aucun fanart neutre du film suivant n'est disponible en cache, réutilise le fanart neutre de la collection TMDb déjà chargée par Up Next.
+- Aucune nouvelle requête de fiche TMDb/Fanart.tv. Les backdrops bruts non vérifiés et les secours Québec avec texte ne sont pas utilisés pour le prochain film.
+- L'affiche reste disponible si aucune image neutre n'est connue. La lecture, l'autoplay, les épisodes et les fenêtres de liens sont inchangés.
+
+2.3.89 (22-11-2026)
+- Correction transversale des fonds de medias : seul un fanart dont la source confirme l'absence de langue peut devenir un fond ordinaire (TMDb/Fanart.tv).
+- Selection centrale dans settings.resolve_fanart_art(), compatible priorite du fournisseur. Les visuels de saison, les affiches, landscapes et les imagettes d'episodes conservent leur fonction.
+- Recherches rapides films/series : le backdrop_path brut est ignore ; reuse uniquement des fanarts verifies du cache, sans nouvelle requete de fiche.
+- Up Next : retire les replis bruts qui pouvaient reinjecter un fanart avec texte, y compris le film suivant d'une saga.
+- Listes personnelles TMDb : le fond personnalise sans etiquette de langue n'est pas applique comme fanart ; il reste editable.
+- Aucun poster n'est recycle automatiquement comme fanart dans les fiches de secours des catalogues externes. Les fonds personnalises explicitement fournis y restent independants.
+- Exception Contenu QC preservee : secours existant, notamment Nish, en absence de galerie neutre ; le cache de metadonnees se met a jour via la version de selection (8).
+- Aucun nouvel appel reseau lors des chargements de listes/widgets ou de la fenetre des liens ; pas de vidage manuel du cache requis.
+
+2.3.88 (22-11-2026)
+- Sagas : utilise exclusivement les backdrops TMDb explicitement sans langue pour les fonds des listes, favoris et fiches de collections, et leurs fanarts AF3. Les affiches conservent les priorités de langue.
+- Recherche de sagas : ne réutilise pas les fonds non vérifiés de l’API de recherche. Un fond neutre transparent est préféré à un titre incrusté lorsque les langues d’images sont inconnues ; aucune nouvelle requête à l'ouverture de la liste.
+- Sélecteur de liens : les fenêtres de sources, progression et leurs sous-fenêtres utilisent le fanart neutre issu des métadonnées déjà en cache, jamais le landscape potentiellement textuel.
+- Ne modifie pas le comportement de secours du menu Contenu QC de la 2.3.87 et ne déclenche aucun appel TMDb supplémentaire pour ces fenêtres.
+
+2.3.87 (21-11-2026)
+- Contenu QC : corrige la disparition des fonds pour les titres sans fanart TMDb neutre (ex. Nish, TMDb 336269). Conserver le fond existant lorsque seule une image avec langue est disponible.
+- Si un fanart sans langue existe, il garde la priorite sur les fonds avec titre ; les fanarts supplementaires restent exclusivement neutres.
+- Retour au classement d'images anterieur en dernier recours et reutilisation des metadonnees en cache, sans requete reseau supplementaire.
+
+2.3.86 (20-11-2026)
+- Contenu QC : les arrière-plans utilisent les fanarts TMDb sans langue, indépendamment des priorités régionales prévues pour les affiches et les miniatures landscape. Repli sur une image neutre Fanart.tv uniquement si sa langue est connue.
+- Correction du cas où une seule image neutre existe : elle devient le fond principal même sans fanart supplémentaire, sans affichage d'une image avec texte dans la rotation Arctic Fuse 3.
+- Aucun nouvel appel réseau, aucun changement aux affiches/landscapes ni invalidation globale du cache.
+
+2.3.85 (20-11-2026)
+- Clearlogos : le logo TMDb du média est désormais prioritaire, y compris lorsque Fanart.tv est activé. Fanart.tv reste disponible en secours si TMDb ne fournit aucun logo. La correction s’applique aux menus, widgets et fenêtres sans requête supplémentaire ni recalcul global des métadonnées.
+
+2.3.84 (20-11-2026)
+- Dans Contenu QC, les affiches de série fr-CA et françaises sans pays indiqué participent au choix de l’affiche d’une saison. À langue égale, l’affiche de la saison reste prioritaire. Le dossier de la saison et les widgets d’épisodes utilisent ce même choix, avec ou sans Fanart.tv.
+
+2.3.83 (20-11-2026)
+- Dans Contenu QC et ses widgets, les affiches en français du Canada sont prioritaires, suivies des affiches françaises sans pays indiqué, puis des affiches anglaises. Une affiche française retenue garde la priorité sur l’affiche RPDb avec notes. Les fiches QC déjà en cache sont actualisées à leur prochaine consultation.
+
+2.3.82 (20-11-2026)
+- Dans Contenu QC et avec le réglage Français (CA), un titre fr-CA explicite reste prioritaire. Lorsqu’il manque, alkoFlix reconnaît le titre original des œuvres québécoises francophones avant le repli sur la France et l’anglais. Les anciennes fiches en français canadien sont actualisées à leur prochaine consultation.
+
+2.3.81 (20-11-2026)
+- Les accroches des films et des séries suivent la priorité des langues des métadonnées, indépendamment du résumé. Contenu QC privilégie l’accroche québécoise. Les anciennes fiches sont actualisées à leur prochaine consultation.
+
+2.3.80 (20-11-2026)
+- Dans Sources → Trier en haut, cochez les formats à privilégier et attribuez-leur une position. Décochez tout pour désactiver cette priorité.
+- Chaque sélecteur de format propose Inclure, Exclure et Préférer en lecture auto. Une exclusion l’emporte toujours sur le classement lorsque les filtres sont appliqués.
+- Les formats et les positions choisis dans la 2.3.79 sont repris à la mise à jour et lors de la restauration d’une ancienne sauvegarde.
+
+2.3.79 (20-11-2026)
+- Dans Sources, les filtres 3D et IMAX proposent Inclure, Exclure, Préférer (lecture auto) et Trier en haut. Par défaut, les fichiers 3D sont exclus et les fichiers IMAX sont inclus. Le choix 3D des installations existantes est conservé.
+- Dans Sources, « Ordre des filtres Trier en haut » permet de choisir les positions des formats. Le premier critère départage les résultats, puis le deuxième en cas d’égalité.
+- Les onglets des réglages sont renommés Navigation, Comptes et Favoris.
+
+2.3.78 (21-11-2026)
+- Images en Français (FR) : France → anglais → langue originale → français sans pays indiqué → image sans texte.
+- Images en Français (CA) et dans Contenu QC : Canada → anglais → France → français sans pays indiqué → langue originale → image sans texte.
+- À la prochaine consultation, alkoFlix recalcule les visuels mis en cache avec l’ancien ordre.
+
+2.3.77 (20-11-2026)
+- Les réglages Métadonnées permettent de choisir séparément Français (FR), Français (CA) ou Anglais (US) pour les textes et les images. Contenu QC privilégie le français canadien pour les deux.
+- Les affiches, logos et fonds tiennent compte du pays fourni par le service, y compris dans la fenêtre des sources. Le mode Français (FR) exclut les variantes explicitement associées à un autre pays. Le cache des anciens visuels se reconstruit à leur prochaine consultation.
+
+2.3.76 (20-11-2026)
+- Les messages de connexion à alkoPaste expliquent comment obtenir une clé API et indiquent le chemin Outils → Me connecter → ALKOPASTE. Le bouton Me connecter ouvre directement la liste des comptes.
+
+2.3.75 (20-11-2026)
+- Une sauvegarde maître peut être restaurée sur une autre version d’alkoFlix, même si sa version d’origine est inconnue. Le format de sauvegarde, les réglages et les bases de données sont vérifiés avant la restauration.
+
+2.3.74 (20-11-2026)
+- Dans Préréglages, chaque sauvegarde maître peut porter le nom de son appareil. Le nom et le code de la sauvegarde choisie s’affichent en lecture seule.
+- Après une réinstallation, reconnectez votre compte alkoPaste. Les sauvegardes sont classées de la plus récente à la plus ancienne. Un maître peut en créer une nouvelle, en reprendre une, la renommer ou remplacer son contenu après confirmation. Un appareil secondaire peut restaurer la sauvegarde de son choix.
+
+2.3.73 (20-11-2026)
+- Réglages au format moderne de Kodi. Les 247 options et commandes des 10 rubriques disposent d’une aide contextuelle en français et en anglais.
+- Adaptation de la lecture des valeurs par défaut pour les préréglages et les sauvegardes alkoFlix.
+
 2.3.72 (20-11-2026)
 - Dans Comptes & services, « Aplatir le calendrier » affiche les épisodes sur une seule liste dans les calendriers des comptes Trakt et MDbList. Le nombre de jours précédents et à venir, l’ordre de tri et le positionnement sur aujourd’hui sont réglables. L’affichage par jour reste le choix par défaut.
 
